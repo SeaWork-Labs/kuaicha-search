@@ -1,0 +1,2 @@
+# 在本机填写自己的 MCP Key 原文；不要添加 Bearer 前缀或分享真实密钥。
+KUAICHA_API_KEY=
